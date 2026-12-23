@@ -154,3 +154,17 @@ local and development environments, never in production.
 attack surface. Restricting Swagger to non production environments will
 preserve developer convenience without compromising production security
 posture.
+
+## ADR-014: Angular frontend and .NET backend in a monorepo
+
+**Decision:** The frontend will be built with Angular as a responsive
+progressive web app, and the backend will be built with .NET (ASP.NET Core).
+Both will live inside a single monorepo.
+
+**Rationale:** Angular provides a component based framework with strong tooling
+for responsive, installable PWAs across the target platforms. ASP.NET Core
+provides a mature, strongly typed backend that pairs well with structured
+domain logic such as dues allocation and ingestion pipelines. A monorepo keeps
+the frontend, backend, and shared contracts versioned together, which suits a
+project of this size. API documentation will remain restricted to local and
+development environments as decided in ADR-013.

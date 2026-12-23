@@ -39,7 +39,9 @@ will adapt responsively to screen size and input method.
 
 ## Planned architecture
 
-The intended architecture is described in
+The planned stack is an Angular frontend, built as a responsive progressive
+web app, and a .NET (ASP.NET Core) backend, both living inside a single
+monorepo. The intended architecture is described in
 [DECISIONS.md](DECISIONS.md), which records accepted design decisions ahead of
 implementation.
 

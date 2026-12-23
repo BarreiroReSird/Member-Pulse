@@ -16,7 +16,8 @@ follows Keep a Changelog, and this project adheres to Semantic Versioning.
 
 - Repository documentation baseline: `README.md`, `CONTRIBUTING.md`,
   `DECISIONS.md`, `LOG.md`, and this `CHANGELOG.md`.
-- Architecture decision records that cover PostgreSQL in Docker Compose, local
+- Architecture decision records that cover PostgreSQL in Docker Compose, the
+  Angular frontend and .NET backend monorepo stack, local
   authentication with mandatory TOTP for privileged roles, RBAC roles,
   FIFO dues with credit remainder, fee change preservation, member billing
   exemptions, discounts, and plans, manual reversals, dual member IDs,
